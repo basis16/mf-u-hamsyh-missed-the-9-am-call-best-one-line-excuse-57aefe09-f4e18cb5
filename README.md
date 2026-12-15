@@ -28,6 +28,11 @@ The excuse leans on a familiar remote-work mishap — recurring meetings that sh
 - Output: `/output/entry.txt`, UTF-8 text containing a single line followed by a trailing newline.
 - Length: 113 characters for the line itself, within the 1–120 character limit.
 - No network access, external APIs, or dependencies are used.
+- Verified by running `node main.ts`: the written file is 118 bytes (113
+  characters, 22 words, plus the trailing newline; the em dash and curly
+  apostrophe account for the extra UTF-8 bytes), leaving 7 characters of
+  headroom under the limit, with SHA-256
+  `86e6f16ce79cee353c305264164b08e6ee1c21896fb1febd84a18747cf618a3a`.
 
 ---
 
